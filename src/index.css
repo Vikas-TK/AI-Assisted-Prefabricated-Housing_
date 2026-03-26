@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 97%;
+    --foreground: 220 15% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 12%;
+
+    --primary: 22 65% 48%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 152 28% 42%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 40 15% 92%;
+    --muted-foreground: 220 10% 46%;
+
+    --accent: 152 28% 42%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 12% 87%;
+    --input: 40 12% 87%;
+    --ring: 22 65% 48%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 40 15% 94%;
+    --sidebar-foreground: 220 15% 12%;
+    --sidebar-primary: 22 65% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 152 28% 42%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 40 12% 87%;
+    --sidebar-ring: 22 65% 48%;
+
+    --font-display: 'DM Serif Display', serif;
+    --font-body: 'Inter', sans-serif;
+
+    --gradient-hero: linear-gradient(135deg, hsl(22 65% 48%), hsl(16 70% 38%));
+    --gradient-sage: linear-gradient(135deg, hsl(152 28% 42%), hsl(152 32% 34%));
+    --gradient-warm: linear-gradient(135deg, hsl(40 20% 97%), hsl(36 30% 92%));
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.8), hsl(0 0% 100% / 0.4));
+    --shadow-card: 0 1px 3px hsl(220 15% 12% / 0.04), 0 4px 24px -4px hsl(220 15% 12% / 0.06);
+    --shadow-elevated: 0 8px 40px -8px hsl(220 15% 12% / 0.1), 0 2px 8px hsl(220 15% 12% / 0.04);
+    --shadow-glow: 0 0 40px hsl(22 65% 48% / 0.15);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
+  }
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+  .gradient-sage {
+    background: var(--gradient-sage);
+  }
+  .gradient-glass {
+    background: var(--gradient-glass);
+    backdrop-filter: blur(12px);
+  }
+  .glass-card {
+    background: hsl(0 0% 100% / 0.7);
+    backdrop-filter: blur(16px);
+    border: 1px solid hsl(0 0% 100% / 0.5);
+  }
+}
